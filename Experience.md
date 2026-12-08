@@ -52,7 +52,7 @@ It started with a quick audio check and small talk, then I introduced myself.
   - Check that the ticket exists, get the check-in time, and compute `Duration.between(checkIn, Instant.now())`
   - If `duration.toHours() == 0`, charge by minutes. Otherwise charge by hours plus minutes.
 
-**Follow-up: How many classes do you have? Can you make it more object-oriented?**
+**Follow-up: He asked "How many classes do you have?", I said, "Only one class for now", He asked, "Can you make it more object-oriented?"** (Expecting to follow S.O.L.I.D principles)
 - **`ParkingRepository`**: holds the ticket → check-in time map and handles insert, lookup and remove
 - **`ChargeDriver`**: one method, `calculate(hours, minutes)`, with a constant rate of ₹60/hour (he let me pick the price)
 - **`Parking`** (main class): uses `ParkingRepository` and `ChargeDriver`
