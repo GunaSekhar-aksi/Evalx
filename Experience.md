@@ -13,6 +13,7 @@ It started with a quick audio check and small talk, then I introduced myself.
   - I offered to go deeper into how the payments were built. He said that wasn't needed and moved on.
 
 ### 3. DSA – Valid Anagram
+- He asked me to open any IDE of my choice, i Opened VS code.
 **Clarifications I asked:**
 - `abcd` / `dcba` → anagrams ✅
 - Strings of different lengths → never anagrams, so I check the length first
